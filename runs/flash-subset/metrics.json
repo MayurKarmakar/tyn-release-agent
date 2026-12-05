@@ -1,0 +1,101 @@
+{
+  "run": {
+    "started_at": "2026-12-05T09:16:13.594Z",
+    "status": "completed",
+    "model": "deepseek-flash",
+    "release": "R2.4",
+    "verdict": "BLOCKED",
+    "max_run_tokens": 2000000
+  },
+  "wall_time_ms": {
+    "total": 77735,
+    "setup": 2694,
+    "discovery": 52145,
+    "requirements": 22896,
+    "sum_of_requirement_loops": 40257
+  },
+  "totals": {
+    "model_turns": 21,
+    "tool_calls": 42,
+    "tool_errors": 0,
+    "finish_rejections": 0,
+    "nudges": 0,
+    "model_errors": 0,
+    "jira_requests": 74,
+    "tool_result_chars": 46534
+  },
+  "tokens": {
+    "input_tokens": 21241,
+    "output_tokens": 7595,
+    "cache_read_input_tokens": 103168,
+    "cache_creation_input_tokens": 0,
+    "cache_hit_ratio": 0.829
+  },
+  "model_latency_ms": {
+    "total": 42383,
+    "mean": 2018,
+    "max": 6476
+  },
+  "cost": {
+    "currency": "USD",
+    "estimated": 0.016105,
+    "rates": {
+      "input": 0.3,
+      "cacheHit": 0.006,
+      "output": 1.2
+    },
+    "note": "Estimate at list rates per 1M tokens, checked 5 Dec 2026 (DeepSeek: the peak rates, so an upper bound; off-peak usage is billed at half). Assumes input_tokens excludes cache reads."
+  },
+  "loops": [
+    {
+      "name": "discovery",
+      "status": "done",
+      "duration_ms": 52145,
+      "turns": 5,
+      "tool_calls": 15,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 8164,
+        "output_tokens": 1538,
+        "cache_read_input_tokens": 15872,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.00439
+    },
+    {
+      "name": "REQ-08",
+      "status": "done",
+      "decision": "FAIL",
+      "duration_ms": 17367,
+      "turns": 7,
+      "tool_calls": 11,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 4881,
+        "output_tokens": 2406,
+        "cache_read_input_tokens": 32896,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.004549
+    },
+    {
+      "name": "REQ-12",
+      "status": "done",
+      "decision": "FAIL",
+      "duration_ms": 22890,
+      "turns": 9,
+      "tool_calls": 16,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 8196,
+        "output_tokens": 3651,
+        "cache_read_input_tokens": 54400,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.007166
+    }
+  ]
+}

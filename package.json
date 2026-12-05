@@ -1,0 +1,35 @@
+{
+  "name": "tyn-release-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tool-using AI agent that assesses Jira release evidence for release readiness",
+  "type": "module",
+  "packageManager": "pnpm@11.21.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "jira:check": "tsx src/cli.ts check-jira",
+    "jira:import": "tsx src/cli.ts import",
+    "jira:verify": "tsx src/cli.ts verify-import",
+    "llm:check": "tsx src/cli.ts llm-check",
+    "assess": "tsx src/cli.ts assess",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "answer-key": "tsx scripts/compare-answer-key.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.17.0",
+    "commander": "15.1.0",
+    "dotenv": "18.0.10",
+    "p-limit": "7.3.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

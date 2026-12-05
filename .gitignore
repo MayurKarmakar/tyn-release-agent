@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Secrets and local state (never commit)
+.env
+.env.*
+!.env.example
+.import-state*.json
+
+# OS / editor noise
+.DS_Store
+*.log
+.vscode/
+.idea/

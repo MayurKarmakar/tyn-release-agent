@@ -1,0 +1,271 @@
+{
+  "run": {
+    "started_at": "2026-12-05T09:25:15.198Z",
+    "status": "completed",
+    "model": "deepseek-flash",
+    "release": "R2.4",
+    "verdict": "BLOCKED",
+    "max_run_tokens": 2000000
+  },
+  "wall_time_ms": {
+    "total": 111439,
+    "setup": 2492,
+    "discovery": 26591,
+    "requirements": 82356,
+    "sum_of_requirement_loops": 239451
+  },
+  "totals": {
+    "model_turns": 88,
+    "tool_calls": 199,
+    "tool_errors": 0,
+    "finish_rejections": 1,
+    "nudges": 0,
+    "model_errors": 0,
+    "jira_requests": 276,
+    "tool_result_chars": 185809
+  },
+  "tokens": {
+    "input_tokens": 65357,
+    "output_tokens": 34713,
+    "cache_read_input_tokens": 483328,
+    "cache_creation_input_tokens": 0,
+    "cache_hit_ratio": 0.881
+  },
+  "model_latency_ms": {
+    "total": 198580,
+    "mean": 2257,
+    "max": 7227
+  },
+  "cost": {
+    "currency": "USD",
+    "estimated": 0.064163,
+    "rates": {
+      "input": 0.3,
+      "cacheHit": 0.006,
+      "output": 1.2
+    },
+    "note": "Estimate at list rates per 1M tokens, checked 5 Dec 2026 (DeepSeek: the peak rates, so an upper bound; off-peak usage is billed at half). Assumes input_tokens excludes cache reads."
+  },
+  "loops": [
+    {
+      "name": "discovery",
+      "status": "done",
+      "duration_ms": 26591,
+      "turns": 5,
+      "tool_calls": 16,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 5954,
+        "output_tokens": 1689,
+        "cache_read_input_tokens": 18560,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.003924
+    },
+    {
+      "name": "REQ-01",
+      "status": "done",
+      "decision": "PASS",
+      "duration_ms": 26083,
+      "turns": 8,
+      "tool_calls": 18,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 6353,
+        "output_tokens": 3326,
+        "cache_read_input_tokens": 50688,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.006201
+    },
+    {
+      "name": "REQ-02",
+      "status": "done",
+      "decision": "FAIL",
+      "duration_ms": 23734,
+      "turns": 7,
+      "tool_calls": 16,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 8217,
+        "output_tokens": 3196,
+        "cache_read_input_tokens": 43648,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.006562
+    },
+    {
+      "name": "REQ-03",
+      "status": "done",
+      "decision": "INSUFFICIENT_EVIDENCE",
+      "duration_ms": 21305,
+      "turns": 7,
+      "tool_calls": 15,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 4563,
+        "output_tokens": 3056,
+        "cache_read_input_tokens": 40448,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.005279
+    },
+    {
+      "name": "REQ-04",
+      "status": "done",
+      "decision": "PASS",
+      "duration_ms": 24380,
+      "turns": 7,
+      "tool_calls": 20,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 5842,
+        "output_tokens": 2696,
+        "cache_read_input_tokens": 39552,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.005225
+    },
+    {
+      "name": "REQ-05",
+      "status": "done",
+      "decision": "FAIL",
+      "duration_ms": 11788,
+      "turns": 5,
+      "tool_calls": 11,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 3771,
+        "output_tokens": 1709,
+        "cache_read_input_tokens": 23168,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.003321
+    },
+    {
+      "name": "REQ-06",
+      "status": "done",
+      "decision": "INSUFFICIENT_EVIDENCE",
+      "duration_ms": 15468,
+      "turns": 6,
+      "tool_calls": 14,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 3919,
+        "output_tokens": 2165,
+        "cache_read_input_tokens": 28544,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.003945
+    },
+    {
+      "name": "REQ-07",
+      "status": "done",
+      "decision": "PASS",
+      "duration_ms": 20665,
+      "turns": 7,
+      "tool_calls": 17,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 5100,
+        "output_tokens": 3474,
+        "cache_read_input_tokens": 39552,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.005936
+    },
+    {
+      "name": "REQ-08",
+      "status": "done",
+      "decision": "FAIL",
+      "duration_ms": 15534,
+      "turns": 7,
+      "tool_calls": 13,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 4028,
+        "output_tokens": 2107,
+        "cache_read_input_tokens": 34944,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.003946
+    },
+    {
+      "name": "REQ-09",
+      "status": "done",
+      "decision": "INSUFFICIENT_EVIDENCE",
+      "duration_ms": 22608,
+      "turns": 7,
+      "tool_calls": 20,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 4896,
+        "output_tokens": 3854,
+        "cache_read_input_tokens": 43904,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.006357
+    },
+    {
+      "name": "REQ-10",
+      "status": "done",
+      "decision": "PASS",
+      "duration_ms": 20710,
+      "turns": 9,
+      "tool_calls": 13,
+      "tool_errors": 0,
+      "finish_rejections": 1,
+      "tokens": {
+        "input_tokens": 3774,
+        "output_tokens": 2902,
+        "cache_read_input_tokens": 49024,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.004909
+    },
+    {
+      "name": "REQ-11",
+      "status": "done",
+      "decision": "INSUFFICIENT_EVIDENCE",
+      "duration_ms": 25262,
+      "turns": 8,
+      "tool_calls": 17,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 6005,
+        "output_tokens": 2731,
+        "cache_read_input_tokens": 48512,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.00537
+    },
+    {
+      "name": "REQ-12",
+      "status": "done",
+      "decision": "FAIL",
+      "duration_ms": 11914,
+      "turns": 5,
+      "tool_calls": 9,
+      "tool_errors": 0,
+      "finish_rejections": 0,
+      "tokens": {
+        "input_tokens": 2935,
+        "output_tokens": 1808,
+        "cache_read_input_tokens": 22784,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.003187
+    }
+  ]
+}
